@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Profile and Progress</title>
+    <link rel="stylesheet" href="profile_progress.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a class="logo" href="../person_1_homepage/homepage.html">Learnify</a>
+            <nav>
+                <a href="../person_1_homepage/homepage.html">Home</a>
+                <a href="../person_2_course_exploration/course_exploration.html">Courses</a>
+                <a href="../person_3_quizzes/quizzes.html">Quizzes</a>
+                <a class="active" href="#progress">Progress</a>
+                <a href="#profile">Profile</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <section id="profile" class="panel">
+            <h1>My Profile</h1>
+            <p class="page-intro">Add your details and save your learner profile.</p>
+            <form id="profile-form">
+                <div class="form-fields">
+                    <label for="user-name">Name</label>
+                    <input type="text" id="user-name" required>
+
+                    <label for="college">College</label>
+                    <input type="text" id="college" required>
+
+                    <label for="department">Department</label>
+                    <input type="text" id="department" required>
+
+                    <label for="email">Email ID</label>
+                    <input type="email" id="email" required>
+
+                    <button class="button" type="submit">Save Profile</button>
+                    <p id="profile-message" class="message"></p>
+                </div>
+            </form>
+        </section>
+
+        <section id="progress" class="panel progress-panel">
+            <h1>My Learning Progress</h1>
+            <p class="page-intro">Your enrolled courses are organised into ongoing and completed sections.</p>
+            <div class="progress-summary">
+                <div><h2 id="completed-count">0</h2><p>Completed Courses</p></div>
+                <div><h2 id="ongoing-count">0</h2><p>Ongoing Courses</p></div>
+            </div>
+
+            <h2>Completed Courses</h2>
+            <div id="completed-list" class="course-status-list"></div>
+
+            <h2>Ongoing Courses</h2>
+            <div id="ongoing-list" class="course-status-list"></div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 Learnify. Learn at your own pace.</p></footer>
+    <script src="profile_progress.js"></script>
+</body>
+</html>
