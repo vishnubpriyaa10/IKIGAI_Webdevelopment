@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Quizzes</title>
+    <link rel="stylesheet" href="quizzes.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a class="logo" href="../person_1_homepage/homepage.html">Learnify</a>
+            <nav>
+                <a href="../person_1_homepage/homepage.html">Home</a>
+                <a href="../person_2_course_exploration/course_exploration.html">Courses</a>
+                <a class="active" href="quizzes.html">Quizzes</a>
+                <a href="../person_4_profile_progress/profile_progress.html#progress">Progress</a>
+                <a href="../person_4_profile_progress/profile_progress.html#profile">Profile</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <h1>Practice and Quizzes</h1>
+        <p class="page-intro">Complete a course video and mark it as completed to unlock its quiz. Each quiz contains three questions.</p>
+
+        <div id="quiz-course-list">
+            <section class="domain-section">
+                <h2>Programming</h2>
+                <div class="quiz-list">
+                    <div class="quiz-card"><h3>C++ Quiz</h3><p>Test your C++ fundamentals.</p><a class="button" data-course="cpp" href="?course=cpp">Start Quiz</a><p class="quiz-lock-message" hidden>Complete the course video to unlock this quiz.</p></div>
+                    <div class="quiz-card"><h3>Java Quiz</h3><p>Test your Java basics.</p><a class="button" data-course="java" href="?course=java">Start Quiz</a><p class="quiz-lock-message" hidden>Complete the course video to unlock this quiz.</p></div>
+                </div>
+            </section>
+            <section class="domain-section">
+                <h2>Frontend</h2>
+                <div class="quiz-list">
+                    <div class="quiz-card"><h3>HTML Quiz</h3><p>Test your HTML knowledge.</p><a class="button" data-course="html" href="?course=html">Start Quiz</a><p class="quiz-lock-message" hidden>Complete the course video to unlock this quiz.</p></div>
+                    <div class="quiz-card"><h3>CSS Quiz</h3><p>Test your CSS knowledge.</p><a class="button" data-course="css" href="?course=css">Start Quiz</a><p class="quiz-lock-message" hidden>Complete the course video to unlock this quiz.</p></div>
+                    <div class="quiz-card"><h3>JavaScript Quiz</h3><p>Test your JavaScript knowledge.</p><a class="button" data-course="javascript" href="?course=javascript">Start Quiz</a><p class="quiz-lock-message" hidden>Complete the course video to unlock this quiz.</p></div>
+                </div>
+            </section>
+            <section class="domain-section">
+                <h2>Backend</h2>
+                <div class="quiz-list">
+                    <div class="quiz-card"><h3>SQL Quiz</h3><p>Test your SQL knowledge.</p><a class="button" data-course="sql" href="?course=sql">Start Quiz</a><p class="quiz-lock-message" hidden>Complete the course video to unlock this quiz.</p></div>
+                    <div class="quiz-card"><h3>Database Quiz</h3><p>Test your database knowledge.</p><a class="button" data-course="databases" href="?course=databases">Start Quiz</a><p class="quiz-lock-message" hidden>Complete the course video to unlock this quiz.</p></div>
+                </div>
+            </section>
+        </div>
+
+        <section id="quiz-locked" class="quiz-area" hidden>
+            <h2>Quiz locked</h2>
+            <p>Watch this course video and mark it as completed to unlock its quiz.</p>
+            <a id="course-link" class="button" href="../person_2_course_exploration/course_exploration.html">Go to course</a>
+        </section>
+
+        <section id="quiz-area" class="quiz-area" hidden>
+            <h2 id="quiz-title">Course Quiz</h2>
+            <p>Choose one answer for each question and submit your quiz.</p>
+            <form id="quiz-form">
+                <div id="question-list"></div>
+                <button class="button" type="submit">Submit Quiz</button>
+            </form>
+            <div id="quiz-result" class="result-box"></div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 Learnify. Learn at your own pace.</p></footer>
+    <script src="quizzes.js"></script>
+</body>
+</html>
