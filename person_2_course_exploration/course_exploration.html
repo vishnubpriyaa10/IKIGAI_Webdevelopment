@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Courses</title>
+    <link rel="stylesheet" href="course_exploration.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a class="logo" href="../person_1_homepage/homepage.html">Learnify</a>
+            <nav>
+                <a href="../person_1_homepage/homepage.html">Home</a>
+                <a class="active" href="course_exploration.html">Courses</a>
+                <a href="../person_3_quizzes/quizzes.html">Quizzes</a>
+                <a href="../person_4_profile_progress/profile_progress.html#progress">Progress</a>
+                <a href="../person_4_profile_progress/profile_progress.html#profile">Profile</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <h1>Explore Courses</h1>
+        <p class="page-intro">Choose a domain and find a course that matches your learning goals.</p>
+
+        <div id="course-list">
+            <section class="domain-section">
+                <h2>Programming</h2>
+                <div class="course-grid">
+                    <div class="course-card">
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=700&q=80" alt="Programming code">
+                        <div class="card-content"><h3>C++</h3><p>Learn variables, conditions, loops and functions in C++.</p><a class="button" href="?course=cpp">Explore Course</a></div>
+                    </div>
+                    <div class="course-card">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="Laptop and learning">
+                        <div class="card-content"><h3>Java</h3><p>Understand Java syntax, object-oriented basics and simple programs.</p><a class="button" href="?course=java">Explore Course</a></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="domain-section">
+                <h2>Frontend</h2>
+                <div class="course-grid">
+                    <div class="course-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="Web development laptop">
+                        <div class="card-content"><h3>HTML</h3><p>Build web page structure using headings, links, images and forms.</p><a class="button" href="?course=html">Explore Course</a></div>
+                    </div>
+                    <div class="course-card">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80" alt="Code on screen">
+                        <div class="card-content"><h3>CSS</h3><p>Style web pages with colours, spacing, borders and layouts.</p><a class="button" href="?course=css">Explore Course</a></div>
+                    </div>
+                    <div class="course-card">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="Computer for JavaScript learning">
+                        <div class="card-content"><h3>JavaScript</h3><p>Add simple interactions and behaviour to web pages.</p><a class="button" href="?course=javascript">Explore Course</a></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="domain-section">
+                <h2>Backend</h2>
+                <div class="course-grid">
+                    <div class="course-card">
+                        <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=700&q=80" alt="Database server illustration">
+                        <div class="card-content"><h3>SQL</h3><p>Learn how to create tables and retrieve data using SQL queries.</p><a class="button" href="?course=sql">Explore Course</a></div>
+                    </div>
+                    <div class="course-card">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=80" alt="Computer server">
+                        <div class="card-content"><h3>Databases</h3><p>Understand tables, records, relationships and database concepts.</p><a class="button" href="?course=databases">Explore Course</a></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section id="course-details" class="details-box" hidden>
+            <p><a class="button secondary-button" href="course_exploration.html">Browse all courses</a></p>
+            <h2 id="course-title">Course Details</h2>
+            <p id="course-description">Select a course above to see its description and video lesson.</p>
+            <p id="course-domain" class="tag"></p>
+            <button id="enroll-button" class="button" type="button">Enroll in Course</button>
+            <div id="video-area" hidden>
+                <h3>Video Lesson</h3>
+                <div class="video-frame">
+                    <iframe id="course-video" src="" title="Course video lesson" allowfullscreen></iframe>
+                </div>
+                <p>If the video does not play here, <a id="youtube-link" href="#" target="_blank" rel="noopener noreferrer">watch it directly on YouTube</a>.</p>
+                <p>After watching the lesson, select the button below.</p>
+                <button id="watched-button" class="button" type="button">Mark Video as Completed</button>
+                <p id="watch-message" class="message"></p>
+                <a id="quiz-link" class="button secondary-button" href="../person_3_quizzes/quizzes.html" hidden>Start Quiz</a>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 Learnify. Learn at your own pace.</p></footer>
+    <script src="course_exploration.js"></script>
+</body>
+</html>
